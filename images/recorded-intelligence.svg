@@ -422,7 +422,7 @@
     <path
        d="M1040 300H1152"
        fill="none"
-       stroke="url(#data)"
+       stroke="#66E3DC"
        stroke-width="5"
        stroke-linecap="round"
        stroke-linejoin="round"
