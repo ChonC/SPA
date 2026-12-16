@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+
+# Java
+*.class
+
+# JavaScript
+node_modules/
+
+# Python
+__pycache__/
+.venv/
+
+# Codex
+/AGENTS.md
+/security_test.txt
+
