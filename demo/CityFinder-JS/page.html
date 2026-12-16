@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CityFinder · SPA</title>
+<style>/* THEME */</style>
+</head>
+<body>
+<header><nav><div class="logo"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2457c8"/><path d="M20 32c-5-6-10-10-10-16a10 10 0 1 1 20 0c0 6-5 10-10 16Z" fill="white"/><circle cx="20" cy="16" r="4.5" fill="#2457c8"/></svg>City<span>Finder</span></div>
+<div class="top"><button id="showDph" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 7-5 5 5 5m12-10 5 5-5 5m-4-14-4 18"/></svg>기록 보기</button>
+<button id="reset" type="button" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10A8 8 0 1 1 5 17M4 4v6h6"/></svg>처음부터</button></div></nav></header>
+<main id="stage" data-city="houston">
+<section class="intro"><div><h1>주유소 찾기</h1><p>휴스턴에서 고른 기준으로 오스틴에서도 주유소를 찾아보세요.</p></div>
+<div class="route"><span class="hou">휴스턴 <small>Record</small></span><i></i><span class="aus">오스틴 <small>Play</small></span></div></section>
+<div class="work">
+<section class="atlas">
+<div class="mapbar"><div><b id="city"></b><span id="mapInfo"></span></div><strong id="total"></strong></div>
+<div id="map"><img width="450" height="429" alt=""><div class="pins"></div></div>
+<div id="detail" aria-live="polite"></div>
+</section>
+<section class="choices">
+<div class="pre"><span id="step"></span><div class="emblem">SPA</div></div>
+<h2 id="heading" aria-live="polite"></h2>
+<div id="body"></div>
+<div id="message" aria-live="polite"></div>
+</section>
+</div>
+<footer><span>Chon Chung · CityFinder 0.7 기반 · 예제 데이터로 실제 유가와 다릅니다.</span><div><a href="https://github.com/ChonC/SPA" rel="noopener" target="_blank">Java 원본</a><a id="source" href="./CityFinder-JS.zip" download>JS 소스 다운로드</a></div></footer>
+</main>
+<dialog id="history" aria-labelledby="historyTitle"><div class="pre"><span id="dphStatus"></span><button id="close" aria-label="닫기">×</button></div><h2 id="historyTitle">의사결정 이력 (DPH)</h2>
+<p id="xmlInfo"></p><pre id="xml"></pre><p>질문 번호와 답변을 XML로 기록합니다. 오스틴에서는 이 기록을 읽어 새 데이터에 같은 기준을 적용합니다.</p>
+<button id="saveDph" class="primary">XML 저장</button></dialog>
+<script>/* MODULES */</script>
+</body></html>
