@@ -1,8 +1,6 @@
 # SPA 프로그래밍 안내
 
-[영문 README의 Programming Instructions](https://github.com/ChonC/SPA/blob/1c9449fa9683b2a5fe4ea29009831339913496d6/README.md#programming-instructions)를 한국어로 옮겼습니다. 원문의 영화관 찾기는 설계 예시입니다. 1번 그림은 제안한 개념 모델이며, 2~6번은 [Java 소스](https://github.com/ChonC/SPA/tree/1c9449fa9683b2a5fe4ea29009831339913496d6/src)의 주유소 찾기 구현을 바탕으로 다시 그렸습니다. 각 그림 아래에는 코드 해설을 덧붙였습니다.
 
-그림에서 남색은 SPA 공통 클래스와 인터페이스, 청록색은 CityFinder의 구현입니다. 기울임꼴 클래스명은 추상 클래스입니다. `+`는 public, `#`는 protected, `-`는 private이며 밑줄은 정적 멤버입니다. 일부 필드와 메서드, 매개변수는 생략했습니다.
 
 ## 1단계 · 결정 요인 파악하기
 
@@ -14,7 +12,6 @@
 
 “저녁 7시 이후에 이 영화를 볼 수 있는 가장 가까운 영화관은 어디인가요?” 이때 영화 제목과 상영 시간은 후보를 거르는 조건이고, 거리는 후보의 순서를 정하는 기준입니다.
 
-그림의 세 클래스는 영화관 예시를 설명하기 위해 제안한 구조입니다. 저장소에 구현된 응용 사례는 주유소를 찾는 CityFinder입니다.
 
 [README](https://github.com/ChonC/SPA/blob/1c9449fa9683b2a5fe4ea29009831339913496d6/README.md#programming-instructions) · [README.ko](https://github.com/ChonC/SPA/blob/1c9449fa9683b2a5fe4ea29009831339913496d6/README.ko.md)
 
