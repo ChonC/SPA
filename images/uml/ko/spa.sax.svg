@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title"><title id="title">SAX 검색과 정렬</title>
+<rect x="0" y="0" width="1120" height="760" rx="0" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<rect x="34" y="30" width="54" height="40" rx="6" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="61" y="58" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" text-anchor="middle" data-limit="0" >05</text>
+<text x="105" y="61" fill="#162f49" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="32" font-weight="700" text-anchor="start" data-limit="690" >SAX 검색과 정렬</text>
+<text x="1084" y="57" fill="#086c66" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="700" text-anchor="end" data-limit="310" >Java 구현  /  CityFinder</text>
+<path d="M35 92 H1085" fill="none" stroke="#cbd7e3" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="28" y="119" width="370" height="161" rx="9" fill="white" stroke="#234571" stroke-width="1.8"/>
+<rect x="28" y="119" width="370" height="50" rx="8" fill="#234571" stroke="none" stroke-width="1.8"/>
+<rect x="28" y="159" width="370" height="10" rx="0" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="213.0" y="152.04" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" data-limit="354" >ShopSAXManager</text>
+<text x="45" y="200.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" ># entityHasNode(…)</text>
+<text x="45" y="231.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" ># entitySort(…)</text>
+<text x="45" y="262.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" >+ readXML_data()</text>
+<rect x="28" y="354" width="370" height="192" rx="9" fill="white" stroke="#086c66" stroke-width="1.8"/>
+<rect x="28" y="354" width="370" height="50" rx="8" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<rect x="28" y="394" width="370" height="10" rx="0" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="213.0" y="387.04" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" data-limit="354" >GasSAXManager</text>
+<text x="45" y="435.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" >+ findShopHasGas(…)</text>
+<text x="45" y="466.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" >+ findBrandShops(…)</text>
+<text x="45" y="497.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" >+ sortLowestGas(…)</text>
+<text x="45" y="528.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" >+ sortShortestDistance(…)</text>
+<path d="M213 354 L213 298" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M223 298 L213 280 L203 298 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<rect x="443" y="119" width="254" height="161" rx="9" fill="white" stroke="#234571" stroke-width="1.8"/>
+<rect x="443" y="119" width="254" height="50" rx="8" fill="#234571" stroke="none" stroke-width="1.8"/>
+<rect x="443" y="159" width="254" height="10" rx="0" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="570.0" y="152.04" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" data-limit="238" >ShopTask</text>
+<text x="460" y="200.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="223" >+ findCriteria</text>
+<text x="460" y="231.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="223" >+ targetNode</text>
+<text x="460" y="262.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="223" >+ shopList</text>
+<rect x="443" y="354" width="254" height="161" rx="9" fill="white" stroke="#086c66" stroke-width="1.8"/>
+<rect x="443" y="354" width="254" height="50" rx="8" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<rect x="443" y="394" width="254" height="10" rx="0" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="570.0" y="387.04" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" data-limit="238" >GasTask</text>
+<text x="460" y="435.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="223" >+ gasShopInfo</text>
+<text x="460" y="466.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="223" >+ lastShopList</text>
+<path d="M443 475 h254" fill="none" stroke="#c4d1df" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="460" y="497.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="223" >+ reset()</text>
+<path d="M570 354 L570 298" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M580 298 L570 280 L560 298 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<rect x="742" y="119" width="350" height="161" rx="9" fill="white" stroke="#234571" stroke-width="1.8"/>
+<rect x="742" y="119" width="350" height="50" rx="8" fill="#234571" stroke="none" stroke-width="1.8"/>
+<rect x="742" y="159" width="350" height="10" rx="0" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="917.0" y="152.04" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" data-limit="334" >ShopSAXParser</text>
+<text x="759" y="200.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="319" >+ read()</text>
+<text x="759" y="231.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="319" >+ startElement(…)</text>
+<text x="759" y="262.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="319" >+ endElement(…)</text>
+<rect x="742" y="354" width="350" height="161" rx="9" fill="white" stroke="#086c66" stroke-width="1.8"/>
+<rect x="742" y="354" width="350" height="50" rx="8" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<rect x="742" y="394" width="350" height="10" rx="0" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="917.0" y="387.04" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" data-limit="334" >GasSAXParser</text>
+<text x="759" y="435.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="319" >+ startElement(…)</text>
+<text x="759" y="466.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="319" >+ characters(…)</text>
+<text x="759" y="497.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="319" >+ endElement(…)</text>
+<path d="M917 354 L917 298" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M927 298 L917 280 L907 298 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<path d="M398 206 L443 206" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M430 213 L443 206 L430 199 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<path d="M742 206 L697 206" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M710 199 L697 206 L710 213 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<path d="M398 437 L443 437" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M430 444 L443 437 L430 430 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<path d="M742 437 L697 437" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M710 430 L697 437 L710 444 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<path d="M362 546 L362 560 L778 560 L778 515" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M785 528 L778 515 L771 528 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="650" y="566" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="middle" data-limit="0" paint-order="stroke" stroke="#f4f7fb" stroke-width="8">read()</text>
+<rect x="28" y="592" width="370" height="92" rx="9" fill="white" stroke="#234571" stroke-width="1.8"/>
+<rect x="28" y="592" width="370" height="45" rx="8" fill="#234571" stroke="none" stroke-width="1.8"/>
+<rect x="28" y="627" width="370" height="10" rx="0" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="213.0" y="622.205" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" text-anchor="middle" data-limit="354" >ShopSAX_Command</text>
+<text x="45" y="667.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="339" text-decoration="underline">+ C_FIND_SORTED = 4</text>
+<rect x="742" y="592" width="350" height="50" rx="9" fill="white" stroke="#086c66" stroke-width="1.8"/>
+<rect x="742" y="592" width="350" height="50" rx="8" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="917.0" y="624.705" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" text-anchor="middle" data-limit="334" >GasSAX_Command</text>
+<path d="M742 622 L416 622" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M416 612 L398 622 L416 632 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<path d="M917 515 L917 592" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M910 579 L917 592 L924 579 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<path d="M35 707 H1085" fill="none" stroke="#cbd7e3" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M38 733 L74 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M74 743 L92 733 L74 723 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<text x="104" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >상속</text>
+<path d="M203 733 L257 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M244 740 L257 733 L244 726 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="269" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >의존</text>
+<path d="M407 733 L461 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M448 740 L461 733 L448 726 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="473" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >참조</text>
+<text x="595" y="740" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" text-anchor="start" data-limit="0" text-decoration="underline">abc</text>
+<text x="644" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >정적 멤버</text>
+<text x="1080" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="400" text-anchor="end" data-limit="220" >주요 멤버만 표시</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title"><title id="title">영화관 찾기의 결정 요인</title>
+<rect x="0" y="0" width="1120" height="760" rx="0" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<rect x="34" y="30" width="54" height="40" rx="6" fill="#674193" stroke="none" stroke-width="1.8"/>
+<text x="61" y="58" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" text-anchor="middle" data-limit="0" >01</text>
+<text x="105" y="61" fill="#162f49" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="32" font-weight="700" text-anchor="start" data-limit="690" >영화관 찾기의 결정 요인</text>
+<text x="1084" y="57" fill="#674193" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="700" text-anchor="end" data-limit="310" >설계 예시  /  영화관 찾기</text>
+<path d="M35 92 H1085" fill="none" stroke="#cbd7e3" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="337" y="124" width="446" height="141" rx="9" fill="white" stroke="#674193" stroke-width="1.8"/>
+<rect x="337" y="124" width="446" height="51" rx="8" fill="#674193" stroke="none" stroke-width="1.8"/>
+<rect x="337" y="165" width="446" height="10" rx="0" fill="#674193" stroke="none" stroke-width="1.8"/>
+<text x="560.0" y="157.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="430" >MovieTheaterFinder</text>
+<text x="354" y="209.82" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="415" >+ find(…) : Screening[]</text>
+<text x="354" y="245.82" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="415" >+ sortByDistance(…)</text>
+<rect x="40" y="352" width="486" height="209" rx="9" fill="white" stroke="#674193" stroke-width="1.8"/>
+<rect x="40" y="352" width="486" height="51" rx="8" fill="#674193" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="393" width="486" height="10" rx="0" fill="#674193" stroke="none" stroke-width="1.8"/>
+<text x="283.0" y="385.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="470" >MoviePreferences</text>
+<text x="57" y="437.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ movieTitle : String</text>
+<text x="57" y="472.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ earliestTime : LocalTime</text>
+<text x="57" y="507.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ maxDistanceKm : double</text>
+<text x="57" y="542.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ maxTicketPrice : int</text>
+<rect x="594" y="352" width="486" height="209" rx="9" fill="white" stroke="#674193" stroke-width="1.8"/>
+<rect x="594" y="352" width="486" height="51" rx="8" fill="#674193" stroke="none" stroke-width="1.8"/>
+<rect x="594" y="393" width="486" height="10" rx="0" fill="#674193" stroke="none" stroke-width="1.8"/>
+<text x="837.0" y="385.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="470" >Screening</text>
+<text x="611" y="437.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ movieTitle : String</text>
+<text x="611" y="472.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ startTime : LocalTime</text>
+<text x="611" y="507.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ distanceKm : double</text>
+<text x="611" y="542.32" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="455" >+ ticketPrice : int</text>
+<path d="M417 265 L417 306 L275 306 L275 352" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M268 339 L275 352 L282 339 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<path d="M703 265 L703 306 L845 306 L845 352" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M838 339 L845 352 L852 339 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="72" y="320" fill="#674193" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="22" font-weight="700" text-anchor="start" data-limit="0" >사용자가 정한 조건</text>
+<text x="895" y="320" fill="#674193" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="22" font-weight="700" text-anchor="start" data-limit="0" >상영 정보</text>
+<rect x="40" y="591" width="1040" height="95" rx="8" fill="#e5f1f2" stroke="none" stroke-width="1.8"/>
+<rect x="40" y="591" width="5" height="95" rx="2" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="62" y="625" fill="#086c66" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="22" font-weight="700" text-anchor="start" data-limit="1004" >예시  ·  상영 시간과 거리</text>
+<text x="62" y="661" fill="#162f49" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="21" font-weight="400" text-anchor="start" data-limit="1006" >선택한 영화를 19시 이후에 상영하는 영화관을 찾아 가까운 순서대로 정렬합니다.</text>
+<path d="M35 707 H1085" fill="none" stroke="#cbd7e3" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M38 733 L92 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M79 740 L92 733 L79 726 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="104" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >의존</text>
+<text x="1080" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="400" text-anchor="end" data-limit="220" >개념 모델  ·  구현 전</text>
+</svg>

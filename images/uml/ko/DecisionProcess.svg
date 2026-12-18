@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title"><title id="title">다음 질문을 정하는 구조</title>
+<rect x="0" y="0" width="1120" height="760" rx="0" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<rect x="34" y="30" width="54" height="40" rx="6" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="61" y="58" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" text-anchor="middle" data-limit="0" >03</text>
+<text x="105" y="61" fill="#162f49" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="32" font-weight="700" text-anchor="start" data-limit="690" >다음 질문을 정하는 구조</text>
+<text x="1084" y="57" fill="#086c66" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="700" text-anchor="end" data-limit="310" >Java 구현  /  CityFinder</text>
+<path d="M35 92 H1085" fill="none" stroke="#cbd7e3" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="38" y="136" width="420" height="145" rx="9" fill="white" stroke="#086c66" stroke-width="1.8"/>
+<rect x="38" y="136" width="420" height="51" rx="8" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<rect x="38" y="177" width="420" height="10" rx="0" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="248.0" y="169.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="404" >CityFinder</text>
+<text x="55" y="222.82" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="389" text-decoration="underline">- decisionProcess</text>
+<path d="M38 234 h420" fill="none" stroke="#c4d1df" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="55" y="260.82" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="23" font-weight="400" text-anchor="start" data-limit="389" >+ oneClickAutomation()</text>
+<rect x="610" y="119" width="474" height="205" rx="9" fill="white" stroke="#234571" stroke-width="1.8"/>
+<rect x="610" y="119" width="474" height="51" rx="8" fill="#234571" stroke="none" stroke-width="1.8"/>
+<rect x="610" y="160" width="474" height="10" rx="0" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="847.0" y="152.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="458" font-style="italic">DecisionProcess</text>
+<text x="627" y="202.8" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" text-anchor="start" data-limit="443" text-decoration="underline"># userDPH : String</text>
+<text x="627" y="236.8" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" text-anchor="start" data-limit="443" text-decoration="underline"># taskStatus : int</text>
+<path d="M610 247 h474" fill="none" stroke="#c4d1df" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="627" y="270.8" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" text-anchor="start" data-limit="443" >+ getNextQuestion() : Question</text>
+<text x="627" y="304.8" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" text-anchor="start" data-limit="443" >+ getShopListInfo() : ShopElement[]</text>
+<rect x="610" y="416" width="474" height="217" rx="9" fill="white" stroke="#086c66" stroke-width="1.8"/>
+<rect x="610" y="416" width="474" height="51" rx="8" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<rect x="610" y="457" width="474" height="10" rx="0" fill="#086c66" stroke="none" stroke-width="1.8"/>
+<text x="847.0" y="449.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="458" >GasDecisionProcess</text>
+<text x="627" y="501.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="443" text-decoration="underline">- nextQuestion : QueStatus</text>
+<path d="M610 513 h474" fill="none" stroke="#c4d1df" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="627" y="538.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="443" text-decoration="underline">+ setNextQuestion(QueStatus)</text>
+<text x="627" y="575.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="443" >+ getNextQuestion() : Question</text>
+<text x="627" y="612.64" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="21" font-weight="400" text-anchor="start" data-limit="443" >+ getNextPanelQuestion() : Panel</text>
+<rect x="38" y="417" width="420" height="177" rx="9" fill="white" stroke="#234571" stroke-width="1.8"/>
+<rect x="38" y="417" width="420" height="51" rx="8" fill="#234571" stroke="none" stroke-width="1.8"/>
+<rect x="38" y="458" width="420" height="10" rx="0" fill="#234571" stroke="none" stroke-width="1.8"/>
+<text x="248.0" y="450.875" fill="white" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" text-anchor="middle" data-limit="404" >«interface»  Question</text>
+<text x="55" y="502.48" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="22" font-weight="400" text-anchor="start" data-limit="389" >+ doAction() : void</text>
+<text x="55" y="538.48" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="22" font-weight="400" text-anchor="start" data-limit="389" >+ doAutoAction() : void</text>
+<text x="55" y="574.48" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="22" font-weight="400" text-anchor="start" data-limit="389" >+ setNextQuestion() : void</text>
+<path d="M458 218 L610 218" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M597 225 L610 218 L597 211 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="534" y="203" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="middle" data-limit="0" paint-order="stroke" stroke="#f4f7fb" stroke-width="8">사용</text>
+<path d="M847 416 L847 342" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M857 342 L847 324 L837 342 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<path d="M248 281 L248 417" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M241 404 L248 417 L255 404 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="248" y="354" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="middle" data-limit="0" paint-order="stroke" stroke="#f4f7fb" stroke-width="8">doAutoAction()</text>
+<path d="M610 489 L458 489" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M471 482 L458 489 L471 496 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="534" y="473" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="middle" data-limit="0" paint-order="stroke" stroke="#f4f7fb" stroke-width="8">반환</text>
+<path d="M670 324 L670 370 L410 370 L410 417" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M403 404 L410 417 L417 404 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="560" y="678" fill="#086c66" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" text-anchor="middle" data-limit="0" >브랜드 지정  1 → 2 → 3 → 4　　/　　모든 브랜드  1 → 2 → 4</text>
+<path d="M35 707 H1085" fill="none" stroke="#cbd7e3" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M38 733 L74 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M74 743 L92 733 L74 723 Z" stroke="#4a627b" stroke-width="2.5" fill="white"/>
+<text x="104" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >상속</text>
+<path d="M203 733 L257 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M244 740 L257 733 L244 726 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="269" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >의존</text>
+<path d="M407 733 L461 733" fill="none" stroke="#4a627b" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M448 740 L461 733 L448 726 " stroke="#4a627b" stroke-width="2.5" fill="none"/>
+<text x="473" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >참조</text>
+<text x="595" y="740" fill="#162f49" font-family="Liberation Mono, Menlo, monospace" font-size="20" font-weight="400" text-anchor="start" data-limit="0" text-decoration="underline">abc</text>
+<text x="644" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="19" font-weight="600" text-anchor="start" data-limit="0" >정적 멤버</text>
+<text x="1080" y="740" fill="#415971" font-family="Arial, Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif" font-size="18" font-weight="400" text-anchor="end" data-limit="220" >주요 멤버만 표시</text>
+</svg>
