@@ -157,20 +157,45 @@ Gas Station Finder Example:
  
 ![Gas Station Finder SPA](http://chon.techliminal.com/cityfind/images/gas_dp.png)
 
+## Ethical Use
 
+I created SPA in 2001 to help people build useful tools, have fun experimenting, and create new opportunities for work.
 
+I encourage you to use SPA to protect people. For example, a small rescue robot could use SPA to decide when to stop and listen for signs of life under rubble, even when it has lost contact with its operator.
 
+I support civilian and defensive military applications. **I strongly oppose the use of SPA in offensive weapons systems and ask developers to avoid such uses.**
 
+This request expresses my personal views. It adds no conditions or restrictions to the GNU LGPL.
 
+## Safety and High-Risk Applications
 
-<br/><br/><br/><br/>
-Copyright &copy; 2001-2013 Chon Chung. License: Lesser General Public License (LGPL)
-I discovered/created SPA algorithm in year 2001.  I hope it to be used to benefit us: make fun stuff, and create more jobs.  So, I release it as an open source project. 
+SPA is provided "AS IS" without warranty of any kind.
 
+SPA has not been designed, tested, or certified for use as a safety-critical component in high-risk environments where software failure could directly result in death, personal injury, or severe physical or environmental damage.
 
+Such applications include, but are not limited to:
 
+- Nuclear facility control systems
+- Aircraft navigation and air traffic control systems
+- Life-support and critical medical systems
+- Autonomous vehicles and safety-critical robotic systems
+- Weapons systems and military targeting systems
 
+Developers and system integrators are responsible for independently evaluating the suitability of SPA for their intended applications and implementing appropriate safety measures, redundancy, and fail-safe mechanisms.
 
-  
+To the fullest extent permitted by applicable law, the copyright holders disclaim all warranties of fitness for such high-risk applications.
 
+This safety notice does not impose additional restrictions on the rights granted under the GNU LGPL.
+
+## Author and License
+
+**Chon Chung (정용운)** · [SPA repository](https://github.com/ChonC/SPA)
+
+Copyright © 2001–2013, 2026 Chon Chung (정용운)
+
+SPA is free software. You may redistribute it and modify it under the GNU Lesser General Public License as published by the Free Software Foundation, either version 2.1 or, at your option, any later version (`LGPL-2.1-or-later`).
+
+SPA is provided without warranty. See the [full GNU LGPL 2.1 text](LICENSE.md) for the terms and warranty disclaimer. You can also read the [LGPL 2.1 on the Open Source Initiative website](https://opensource.org/license/lgpl-2-1).
+
+Third-party components retain their own copyright notices and applicable license terms.
 
